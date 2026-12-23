@@ -23,7 +23,7 @@ import configparser
 import os
 import sys
 
-__version_info__ = ('devel', '4.0.20')
+__version_info__ = ('devel', '4.0.21')
 __version__ = '-'.join(__version_info__)
 
 __remote_daemon_protocol_version__ = '1.2.0.0'
@@ -114,7 +114,7 @@ def getArguments(dirname):
     parser.add_argument("-prm", "--pdfreadermode", dest="pdfreadermode", action='store_true',
                         help="if set the close button will close pykib complete instead of only the pdf and the Download Button will be labeld with 'save'")
 
-    parser.add_argument("-sbl", "--setbrowserlanguage", dest="setBrowserLanguage", default="en",
+    parser.add_argument("-sbl", "--setbrowserlanguage", dest="setBrowserLanguage",
                         help="Overrides the default Browser Language in format de (for German), en (for English)....")
     parser.add_argument("-scua", "--setCitrixUserAgent", dest="setCitrixUserAgent", action='store_true',
                         help="Overrides the default UserAgent for skipping citrix receivers client detection")
